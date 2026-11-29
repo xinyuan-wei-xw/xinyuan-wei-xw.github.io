@@ -1500,7 +1500,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "",
-      "sessions": 7
+      "sessions": 8
     },
     "VN|Lam Dong|": {
       "city": "",
@@ -1573,7 +1573,7 @@
     },
     "US": {
       "name": "United States",
-      "sessions": 443
+      "sessions": 444
     },
     "VN": {
       "name": "Vietnam",
@@ -1581,7 +1581,7 @@
     }
   },
   "first_start": "2025-10-01",
-  "last_end": "2026-11-27",
+  "last_end": "2026-11-28",
   "metric": "sessions",
   "regions": {
     "(not set)|(not set)": {
@@ -1774,7 +1774,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "",
-      "sessions": 7
+      "sessions": 8
     },
     "US|(not set)": {
       "country": "US",
@@ -1996,6 +1996,6 @@
   "seed_range_days": 365,
   "thresholded": false,
   "timezone": "America/Los_Angeles",
-  "total_sessions": 642,
+  "total_sessions": 643,
   "version": 1
 }
