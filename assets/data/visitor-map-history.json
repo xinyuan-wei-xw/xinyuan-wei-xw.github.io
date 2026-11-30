@@ -125,6 +125,17 @@
       "region": "Heilongjiang",
       "sessions": 1
     },
+    "CN|Henan|Luoyang": {
+      "city": "Luoyang",
+      "country": "CN",
+      "country_name": "China",
+      "location": {
+        "latitude": 34.681934,
+        "longitude": 112.468129
+      },
+      "region": "Henan",
+      "sessions": 2
+    },
     "CN|Hunan|Zhangjiajie": {
       "city": "Zhangjiajie",
       "country": "CN",
@@ -146,6 +157,17 @@
       },
       "region": "Shaanxi",
       "sessions": 1
+    },
+    "CN|Shanghai|Shanghai": {
+      "city": "Shanghai",
+      "country": "CN",
+      "country_name": "China",
+      "location": {
+        "latitude": 31.218398,
+        "longitude": 121.434559
+      },
+      "region": "Shanghai",
+      "sessions": 3
     },
     "CN|Sichuan|Chengdu": {
       "city": "Chengdu",
@@ -174,7 +196,7 @@
       "country": "CN",
       "country_name": "China",
       "region": "",
-      "sessions": 2
+      "sessions": 3
     },
     "CO|Bogota|Bogota": {
       "city": "Bogota",
@@ -502,7 +524,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Connecticut",
-      "sessions": 3
+      "sessions": 4
     },
     "US|Florida|": {
       "city": "",
@@ -647,7 +669,7 @@
         "longitude": -84.401895
       },
       "region": "Georgia",
-      "sessions": 141
+      "sessions": 143
     },
     "US|Georgia|Dacula": {
       "city": "Dacula",
@@ -1371,7 +1393,7 @@
         "longitude": -77.4827
       },
       "region": "Virginia",
-      "sessions": 6
+      "sessions": 7
     },
     "US|Virginia|Chantilly": {
       "city": "Chantilly",
@@ -1537,7 +1559,7 @@
     },
     "CN": {
       "name": "China",
-      "sessions": 11
+      "sessions": 17
     },
     "CO": {
       "name": "Colombia",
@@ -1573,7 +1595,7 @@
     },
     "US": {
       "name": "United States",
-      "sessions": 444
+      "sessions": 448
     },
     "VN": {
       "name": "Vietnam",
@@ -1581,7 +1603,7 @@
     }
   },
   "first_start": "2025-10-01",
-  "last_end": "2026-11-28",
+  "last_end": "2026-11-29",
   "metric": "sessions",
   "regions": {
     "(not set)|(not set)": {
@@ -1642,7 +1664,7 @@
       "country": "CN",
       "country_name": "China",
       "region": "",
-      "sessions": 2
+      "sessions": 3
     },
     "CN|(not set)": {
       "country": "CN",
@@ -1674,6 +1696,12 @@
       "region": "Heilongjiang",
       "sessions": 1
     },
+    "CN|Henan": {
+      "country": "CN",
+      "country_name": "China",
+      "region": "Henan",
+      "sessions": 2
+    },
     "CN|Hunan": {
       "country": "CN",
       "country_name": "China",
@@ -1685,6 +1713,12 @@
       "country_name": "China",
       "region": "Shaanxi",
       "sessions": 1
+    },
+    "CN|Shanghai": {
+      "country": "CN",
+      "country_name": "China",
+      "region": "Shanghai",
+      "sessions": 3
     },
     "CN|Sichuan": {
       "country": "CN",
@@ -1810,7 +1844,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Connecticut",
-      "sessions": 5
+      "sessions": 6
     },
     "US|Florida": {
       "country": "US",
@@ -1822,7 +1856,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Georgia",
-      "sessions": 224
+      "sessions": 226
     },
     "US|Hawaii": {
       "country": "US",
@@ -1966,7 +2000,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Virginia",
-      "sessions": 23
+      "sessions": 24
     },
     "US|Washington": {
       "country": "US",
@@ -1996,6 +2030,6 @@
   "seed_range_days": 365,
   "thresholded": false,
   "timezone": "America/Los_Angeles",
-  "total_sessions": 643,
+  "total_sessions": 653,
   "version": 1
 }
