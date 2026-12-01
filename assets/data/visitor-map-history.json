@@ -345,6 +345,17 @@
       "region": "Alabama",
       "sessions": 1
     },
+    "US|Alabama|Tuscaloosa": {
+      "city": "Tuscaloosa",
+      "country": "US",
+      "country_name": "United States",
+      "location": {
+        "latitude": 33.225115,
+        "longitude": -87.544176
+      },
+      "region": "Alabama",
+      "sessions": 1
+    },
     "US|Arizona|Bullhead City": {
       "city": "Bullhead City",
       "country": "US",
@@ -1595,7 +1606,7 @@
     },
     "US": {
       "name": "United States",
-      "sessions": 448
+      "sessions": 449
     },
     "VN": {
       "name": "Vietnam",
@@ -1603,7 +1614,7 @@
     }
   },
   "first_start": "2025-10-01",
-  "last_end": "2026-11-29",
+  "last_end": "2026-11-30",
   "metric": "sessions",
   "regions": {
     "(not set)|(not set)": {
@@ -1820,7 +1831,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Alabama",
-      "sessions": 1
+      "sessions": 2
     },
     "US|Arizona": {
       "country": "US",
@@ -2030,6 +2041,6 @@
   "seed_range_days": 365,
   "thresholded": false,
   "timezone": "America/Los_Angeles",
-  "total_sessions": 653,
+  "total_sessions": 654,
   "version": 1
 }
