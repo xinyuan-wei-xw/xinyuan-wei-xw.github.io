@@ -311,7 +311,7 @@
         "longitude": 103.853875
       },
       "region": "",
-      "sessions": 82
+      "sessions": 83
     },
     "TW|Changhua County|Beidou Township": {
       "city": "Beidou Township",
@@ -516,6 +516,13 @@
         "latitude": 39.741134,
         "longitude": -104.985962
       },
+      "region": "Colorado",
+      "sessions": 1
+    },
+    "US|Colorado|Kremmling": {
+      "city": "Kremmling",
+      "country": "US",
+      "country_name": "United States",
       "region": "Colorado",
       "sessions": 1
     },
@@ -856,7 +863,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Illinois",
-      "sessions": 9
+      "sessions": 10
     },
     "US|Illinois|Rockford": {
       "city": "Rockford",
@@ -899,7 +906,7 @@
         "longitude": -95.8608
       },
       "region": "Iowa",
-      "sessions": 30
+      "sessions": 31
     },
     "US|Iowa|Des Moines": {
       "city": "Des Moines",
@@ -1404,7 +1411,7 @@
         "longitude": -77.4827
       },
       "region": "Virginia",
-      "sessions": 7
+      "sessions": 8
     },
     "US|Virginia|Chantilly": {
       "city": "Chantilly",
@@ -1598,7 +1605,7 @@
     },
     "SG": {
       "name": "Singapore",
-      "sessions": 167
+      "sessions": 168
     },
     "TW": {
       "name": "Taiwan",
@@ -1606,7 +1613,7 @@
     },
     "US": {
       "name": "United States",
-      "sessions": 453
+      "sessions": 457
     },
     "VN": {
       "name": "Vietnam",
@@ -1614,7 +1621,7 @@
     }
   },
   "first_start": "2025-10-01",
-  "last_end": "2026-12-01",
+  "last_end": "2026-12-02",
   "metric": "sessions",
   "regions": {
     "(not set)|(not set)": {
@@ -1801,7 +1808,7 @@
       "country": "SG",
       "country_name": "Singapore",
       "region": "",
-      "sessions": 105
+      "sessions": 106
     },
     "SG|(not set)": {
       "country": "SG",
@@ -1849,7 +1856,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Colorado",
-      "sessions": 7
+      "sessions": 8
     },
     "US|Connecticut": {
       "country": "US",
@@ -1879,7 +1886,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Illinois",
-      "sessions": 13
+      "sessions": 14
     },
     "US|Indiana": {
       "country": "US",
@@ -1891,7 +1898,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Iowa",
-      "sessions": 32
+      "sessions": 33
     },
     "US|Louisiana": {
       "country": "US",
@@ -2011,7 +2018,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Virginia",
-      "sessions": 24
+      "sessions": 25
     },
     "US|Washington": {
       "country": "US",
@@ -2041,6 +2048,6 @@
   "seed_range_days": 365,
   "thresholded": false,
   "timezone": "America/Los_Angeles",
-  "total_sessions": 659,
+  "total_sessions": 664,
   "version": 1
 }
