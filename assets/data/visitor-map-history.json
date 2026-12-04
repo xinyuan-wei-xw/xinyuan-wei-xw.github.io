@@ -1202,6 +1202,13 @@
       "region": "South Carolina",
       "sessions": 1
     },
+    "US|South Carolina|Slater-Marietta": {
+      "city": "Slater-Marietta",
+      "country": "US",
+      "country_name": "United States",
+      "region": "South Carolina",
+      "sessions": 1
+    },
     "US|Tennessee|Chattanooga": {
       "city": "Chattanooga",
       "country": "US",
@@ -1548,9 +1555,20 @@
       "country_name": "Vietnam",
       "region": "Lam Dong",
       "sessions": 1
+    },
+    "||": {
+      "city": "",
+      "country": "",
+      "country_name": "",
+      "region": "",
+      "sessions": 1
     }
   },
   "countries": {
+    "": {
+      "name": "",
+      "sessions": 1
+    },
     "(not set)": {
       "name": "(not set)",
       "sessions": 1
@@ -1613,7 +1631,7 @@
     },
     "US": {
       "name": "United States",
-      "sessions": 457
+      "sessions": 458
     },
     "VN": {
       "name": "Vietnam",
@@ -1621,7 +1639,7 @@
     }
   },
   "first_start": "2025-10-01",
-  "last_end": "2026-12-02",
+  "last_end": "2026-12-03",
   "metric": "sessions",
   "regions": {
     "(not set)|(not set)": {
@@ -1988,7 +2006,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "South Carolina",
-      "sessions": 3
+      "sessions": 4
     },
     "US|Tennessee": {
       "country": "US",
@@ -2043,11 +2061,17 @@
       "country_name": "Vietnam",
       "region": "Lam Dong",
       "sessions": 1
+    },
+    "|": {
+      "country": "",
+      "country_name": "",
+      "region": "",
+      "sessions": 1
     }
   },
   "seed_range_days": 365,
   "thresholded": false,
   "timezone": "America/Los_Angeles",
-  "total_sessions": 664,
+  "total_sessions": 666,
   "version": 1
 }
