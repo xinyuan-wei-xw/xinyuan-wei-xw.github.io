@@ -28,6 +28,13 @@
       "region": "Buenos Aires Province",
       "sessions": 1
     },
+    "BD|Dhaka Division|": {
+      "city": "",
+      "country": "BD",
+      "country_name": "Bangladesh",
+      "region": "Dhaka Division",
+      "sessions": 1
+    },
     "BH|Capital Governorate|Manama": {
       "city": "Manama",
       "country": "BH",
@@ -47,6 +54,13 @@
       "country": "BR",
       "country_name": "Brazil",
       "region": "State of Rio de Janeiro",
+      "sessions": 1
+    },
+    "BR|State of Sao Paulo|Americana": {
+      "city": "Americana",
+      "country": "BR",
+      "country_name": "Brazil",
+      "region": "State of Sao Paulo",
       "sessions": 1
     },
     "BR|State of Sao Paulo|Franca": {
@@ -209,6 +223,13 @@
       "region": "Bogota",
       "sessions": 1
     },
+    "CO|Boyaca|Garagoa": {
+      "city": "Garagoa",
+      "country": "CO",
+      "country_name": "Colombia",
+      "region": "Boyaca",
+      "sessions": 1
+    },
     "CO|Cundinamarca|Soacha": {
       "city": "Soacha",
       "country": "CO",
@@ -311,7 +332,7 @@
         "longitude": 103.853875
       },
       "region": "",
-      "sessions": 83
+      "sessions": 97
     },
     "TW|Changhua County|Beidou Township": {
       "city": "Beidou Township",
@@ -1028,7 +1049,7 @@
         "longitude": -73.981963
       },
       "region": "New York",
-      "sessions": 2
+      "sessions": 3
     },
     "US|New York|Oswego": {
       "city": "Oswego",
@@ -1581,13 +1602,17 @@
       "name": "Argentina",
       "sessions": 1
     },
+    "BD": {
+      "name": "Bangladesh",
+      "sessions": 1
+    },
     "BH": {
       "name": "Bahrain",
       "sessions": 1
     },
     "BR": {
       "name": "Brazil",
-      "sessions": 3
+      "sessions": 4
     },
     "CA": {
       "name": "Canada",
@@ -1599,7 +1624,7 @@
     },
     "CO": {
       "name": "Colombia",
-      "sessions": 3
+      "sessions": 4
     },
     "DE": {
       "name": "Germany",
@@ -1623,7 +1648,7 @@
     },
     "SG": {
       "name": "Singapore",
-      "sessions": 168
+      "sessions": 182
     },
     "TW": {
       "name": "Taiwan",
@@ -1631,7 +1656,7 @@
     },
     "US": {
       "name": "United States",
-      "sessions": 458
+      "sessions": 459
     },
     "VN": {
       "name": "Vietnam",
@@ -1639,7 +1664,7 @@
     }
   },
   "first_start": "2025-10-01",
-  "last_end": "2026-12-03",
+  "last_end": "2026-12-04",
   "metric": "sessions",
   "regions": {
     "(not set)|(not set)": {
@@ -1666,6 +1691,12 @@
       "region": "Buenos Aires Province",
       "sessions": 1
     },
+    "BD|Dhaka Division": {
+      "country": "BD",
+      "country_name": "Bangladesh",
+      "region": "Dhaka Division",
+      "sessions": 1
+    },
     "BH|Capital Governorate": {
       "country": "BH",
       "country_name": "Bahrain",
@@ -1682,7 +1713,7 @@
       "country": "BR",
       "country_name": "Brazil",
       "region": "State of Sao Paulo",
-      "sessions": 1
+      "sessions": 2
     },
     "CA|Ontario": {
       "country": "CA",
@@ -1774,6 +1805,12 @@
       "region": "Bogota",
       "sessions": 1
     },
+    "CO|Boyaca": {
+      "country": "CO",
+      "country_name": "Colombia",
+      "region": "Boyaca",
+      "sessions": 1
+    },
     "CO|Cundinamarca": {
       "country": "CO",
       "country_name": "Colombia",
@@ -1826,7 +1863,7 @@
       "country": "SG",
       "country_name": "Singapore",
       "region": "",
-      "sessions": 106
+      "sessions": 120
     },
     "SG|(not set)": {
       "country": "SG",
@@ -1970,7 +2007,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "New York",
-      "sessions": 7
+      "sessions": 8
     },
     "US|North Carolina": {
       "country": "US",
@@ -2072,6 +2109,6 @@
   "seed_range_days": 365,
   "thresholded": false,
   "timezone": "America/Los_Angeles",
-  "total_sessions": 666,
+  "total_sessions": 684,
   "version": 1
 }
