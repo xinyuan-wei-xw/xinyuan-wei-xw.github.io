@@ -21,6 +21,13 @@
       "region": "",
       "sessions": 1
     },
+    "AR|Buenos Aires Province|Garin": {
+      "city": "Garin",
+      "country": "AR",
+      "country_name": "Argentina",
+      "region": "Buenos Aires Province",
+      "sessions": 1
+    },
     "AR|Buenos Aires Province|San Vicente": {
       "city": "San Vicente",
       "country": "AR",
@@ -40,6 +47,13 @@
       "country": "BH",
       "country_name": "Bahrain",
       "region": "Capital Governorate",
+      "sessions": 1
+    },
+    "BR|State of Rio Grande do Sul|Cruz Alta": {
+      "city": "Cruz Alta",
+      "country": "BR",
+      "country_name": "Brazil",
+      "region": "State of Rio Grande do Sul",
       "sessions": 1
     },
     "BR|State of Rio de Janeiro|Cabo Frio": {
@@ -255,6 +269,13 @@
       "region": "(not set)",
       "sessions": 2
     },
+    "DE|Hessen|Frankfurt am Main": {
+      "city": "Frankfurt am Main",
+      "country": "DE",
+      "country_name": "Germany",
+      "region": "Hessen",
+      "sessions": 1
+    },
     "GB|England|London": {
       "city": "London",
       "country": "GB",
@@ -332,7 +353,7 @@
         "longitude": 103.853875
       },
       "region": "",
-      "sessions": 97
+      "sessions": 98
     },
     "TW|Changhua County|Beidou Township": {
       "city": "Beidou Township",
@@ -708,7 +729,7 @@
         "longitude": -84.401895
       },
       "region": "Georgia",
-      "sessions": 147
+      "sessions": 148
     },
     "US|Georgia|Dacula": {
       "city": "Dacula",
@@ -1600,7 +1621,7 @@
     },
     "AR": {
       "name": "Argentina",
-      "sessions": 1
+      "sessions": 2
     },
     "BD": {
       "name": "Bangladesh",
@@ -1612,7 +1633,7 @@
     },
     "BR": {
       "name": "Brazil",
-      "sessions": 4
+      "sessions": 5
     },
     "CA": {
       "name": "Canada",
@@ -1628,7 +1649,7 @@
     },
     "DE": {
       "name": "Germany",
-      "sessions": 2
+      "sessions": 3
     },
     "GB": {
       "name": "United Kingdom",
@@ -1648,7 +1669,7 @@
     },
     "SG": {
       "name": "Singapore",
-      "sessions": 182
+      "sessions": 183
     },
     "TW": {
       "name": "Taiwan",
@@ -1656,7 +1677,7 @@
     },
     "US": {
       "name": "United States",
-      "sessions": 459
+      "sessions": 460
     },
     "VN": {
       "name": "Vietnam",
@@ -1664,7 +1685,7 @@
     }
   },
   "first_start": "2025-10-01",
-  "last_end": "2026-12-04",
+  "last_end": "2026-12-05",
   "metric": "sessions",
   "regions": {
     "(not set)|(not set)": {
@@ -1689,7 +1710,7 @@
       "country": "AR",
       "country_name": "Argentina",
       "region": "Buenos Aires Province",
-      "sessions": 1
+      "sessions": 2
     },
     "BD|Dhaka Division": {
       "country": "BD",
@@ -1701,6 +1722,12 @@
       "country": "BH",
       "country_name": "Bahrain",
       "region": "Capital Governorate",
+      "sessions": 1
+    },
+    "BR|State of Rio Grande do Sul": {
+      "country": "BR",
+      "country_name": "Brazil",
+      "region": "State of Rio Grande do Sul",
       "sessions": 1
     },
     "BR|State of Rio de Janeiro": {
@@ -1829,6 +1856,12 @@
       "region": "(not set)",
       "sessions": 2
     },
+    "DE|Hessen": {
+      "country": "DE",
+      "country_name": "Germany",
+      "region": "Hessen",
+      "sessions": 1
+    },
     "GB|England": {
       "country": "GB",
       "country_name": "United Kingdom",
@@ -1863,7 +1896,7 @@
       "country": "SG",
       "country_name": "Singapore",
       "region": "",
-      "sessions": 120
+      "sessions": 121
     },
     "SG|(not set)": {
       "country": "SG",
@@ -1929,7 +1962,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Georgia",
-      "sessions": 230
+      "sessions": 231
     },
     "US|Hawaii": {
       "country": "US",
@@ -2109,6 +2142,6 @@
   "seed_range_days": 365,
   "thresholded": false,
   "timezone": "America/Los_Angeles",
-  "total_sessions": 684,
+  "total_sessions": 689,
   "version": 1
 }
