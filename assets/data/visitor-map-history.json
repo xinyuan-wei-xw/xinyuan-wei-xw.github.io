@@ -353,7 +353,7 @@
         "longitude": 103.853875
       },
       "region": "",
-      "sessions": 99
+      "sessions": 100
     },
     "TW|Changhua County|Beidou Township": {
       "city": "Beidou Township",
@@ -1006,7 +1006,7 @@
         "longitude": -93.253732
       },
       "region": "Minnesota",
-      "sessions": 1
+      "sessions": 2
     },
     "US|Missouri|Kansas City": {
       "city": "Kansas City",
@@ -1669,7 +1669,7 @@
     },
     "SG": {
       "name": "Singapore",
-      "sessions": 184
+      "sessions": 185
     },
     "TW": {
       "name": "Taiwan",
@@ -1677,7 +1677,7 @@
     },
     "US": {
       "name": "United States",
-      "sessions": 464
+      "sessions": 465
     },
     "VN": {
       "name": "Vietnam",
@@ -1685,7 +1685,7 @@
     }
   },
   "first_start": "2025-10-01",
-  "last_end": "2026-12-06",
+  "last_end": "2026-12-07",
   "metric": "sessions",
   "regions": {
     "(not set)|(not set)": {
@@ -1896,7 +1896,7 @@
       "country": "SG",
       "country_name": "Singapore",
       "region": "",
-      "sessions": 122
+      "sessions": 123
     },
     "SG|(not set)": {
       "country": "SG",
@@ -2016,7 +2016,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Minnesota",
-      "sessions": 1
+      "sessions": 2
     },
     "US|Missouri": {
       "country": "US",
@@ -2142,6 +2142,6 @@
   "seed_range_days": 365,
   "thresholded": false,
   "timezone": "America/Los_Angeles",
-  "total_sessions": 694,
+  "total_sessions": 696,
   "version": 1
 }
