@@ -49,6 +49,13 @@
       "region": "Capital Governorate",
       "sessions": 1
     },
+    "BR|State of Bahia|Mutuipe": {
+      "city": "Mutuipe",
+      "country": "BR",
+      "country_name": "Brazil",
+      "region": "State of Bahia",
+      "sessions": 1
+    },
     "BR|State of Rio Grande do Sul|Cruz Alta": {
       "city": "Cruz Alta",
       "country": "BR",
@@ -353,7 +360,7 @@
         "longitude": 103.853875
       },
       "region": "",
-      "sessions": 101
+      "sessions": 102
     },
     "TW|Changhua County|Beidou Township": {
       "city": "Beidou Township",
@@ -1633,7 +1640,7 @@
     },
     "BR": {
       "name": "Brazil",
-      "sessions": 5
+      "sessions": 6
     },
     "CA": {
       "name": "Canada",
@@ -1669,7 +1676,7 @@
     },
     "SG": {
       "name": "Singapore",
-      "sessions": 186
+      "sessions": 187
     },
     "TW": {
       "name": "Taiwan",
@@ -1685,7 +1692,7 @@
     }
   },
   "first_start": "2025-10-01",
-  "last_end": "2026-12-08",
+  "last_end": "2026-12-09",
   "metric": "sessions",
   "regions": {
     "(not set)|(not set)": {
@@ -1722,6 +1729,12 @@
       "country": "BH",
       "country_name": "Bahrain",
       "region": "Capital Governorate",
+      "sessions": 1
+    },
+    "BR|State of Bahia": {
+      "country": "BR",
+      "country_name": "Brazil",
+      "region": "State of Bahia",
       "sessions": 1
     },
     "BR|State of Rio Grande do Sul": {
@@ -1896,7 +1909,7 @@
       "country": "SG",
       "country_name": "Singapore",
       "region": "",
-      "sessions": 124
+      "sessions": 125
     },
     "SG|(not set)": {
       "country": "SG",
@@ -2142,6 +2155,6 @@
   "seed_range_days": 365,
   "thresholded": false,
   "timezone": "America/Los_Angeles",
-  "total_sessions": 697,
+  "total_sessions": 699,
   "version": 1
 }
