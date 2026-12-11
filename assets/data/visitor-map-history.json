@@ -360,7 +360,7 @@
         "longitude": 103.853875
       },
       "region": "",
-      "sessions": 102
+      "sessions": 103
     },
     "TW|Changhua County|Beidou Township": {
       "city": "Beidou Township",
@@ -736,7 +736,7 @@
         "longitude": -84.401895
       },
       "region": "Georgia",
-      "sessions": 149
+      "sessions": 150
     },
     "US|Georgia|Dacula": {
       "city": "Dacula",
@@ -955,7 +955,7 @@
         "longitude": -95.8608
       },
       "region": "Iowa",
-      "sessions": 32
+      "sessions": 33
     },
     "US|Iowa|Des Moines": {
       "city": "Des Moines",
@@ -1044,6 +1044,24 @@
       "city": "Jersey City",
       "country": "US",
       "country_name": "United States",
+      "region": "New Jersey",
+      "sessions": 1
+    },
+    "US|New Jersey|Mount Laurel Township": {
+      "city": "Mount Laurel Township",
+      "country": "US",
+      "country_name": "United States",
+      "region": "New Jersey",
+      "sessions": 1
+    },
+    "US|New Jersey|Newark": {
+      "city": "Newark",
+      "country": "US",
+      "country_name": "United States",
+      "location": {
+        "latitude": 40.700421,
+        "longitude": -74.170005
+      },
       "region": "New Jersey",
       "sessions": 1
     },
@@ -1676,7 +1694,7 @@
     },
     "SG": {
       "name": "Singapore",
-      "sessions": 187
+      "sessions": 188
     },
     "TW": {
       "name": "Taiwan",
@@ -1684,7 +1702,7 @@
     },
     "US": {
       "name": "United States",
-      "sessions": 465
+      "sessions": 468
     },
     "VN": {
       "name": "Vietnam",
@@ -1692,7 +1710,7 @@
     }
   },
   "first_start": "2025-10-01",
-  "last_end": "2026-12-09",
+  "last_end": "2026-12-10",
   "metric": "sessions",
   "regions": {
     "(not set)|(not set)": {
@@ -1909,7 +1927,7 @@
       "country": "SG",
       "country_name": "Singapore",
       "region": "",
-      "sessions": 125
+      "sessions": 126
     },
     "SG|(not set)": {
       "country": "SG",
@@ -1975,7 +1993,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Georgia",
-      "sessions": 232
+      "sessions": 233
     },
     "US|Hawaii": {
       "country": "US",
@@ -1999,7 +2017,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Iowa",
-      "sessions": 34
+      "sessions": 35
     },
     "US|Louisiana": {
       "country": "US",
@@ -2047,7 +2065,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "New Jersey",
-      "sessions": 4
+      "sessions": 5
     },
     "US|New York": {
       "country": "US",
@@ -2155,6 +2173,6 @@
   "seed_range_days": 365,
   "thresholded": false,
   "timezone": "America/Los_Angeles",
-  "total_sessions": 699,
+  "total_sessions": 703,
   "version": 1
 }
