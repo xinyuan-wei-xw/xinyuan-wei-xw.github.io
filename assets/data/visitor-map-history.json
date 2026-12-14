@@ -360,7 +360,7 @@
         "longitude": 103.853875
       },
       "region": "",
-      "sessions": 104
+      "sessions": 112
     },
     "TW|Changhua County|Beidou Township": {
       "city": "Beidou Township",
@@ -736,7 +736,7 @@
         "longitude": -84.401895
       },
       "region": "Georgia",
-      "sessions": 151
+      "sessions": 152
     },
     "US|Georgia|Dacula": {
       "city": "Dacula",
@@ -1712,7 +1712,7 @@
     },
     "SG": {
       "name": "Singapore",
-      "sessions": 189
+      "sessions": 197
     },
     "TW": {
       "name": "Taiwan",
@@ -1720,7 +1720,7 @@
     },
     "US": {
       "name": "United States",
-      "sessions": 473
+      "sessions": 474
     },
     "VN": {
       "name": "Vietnam",
@@ -1728,7 +1728,7 @@
     }
   },
   "first_start": "2025-10-01",
-  "last_end": "2026-12-12",
+  "last_end": "2026-12-13",
   "metric": "sessions",
   "regions": {
     "(not set)|(not set)": {
@@ -1945,7 +1945,7 @@
       "country": "SG",
       "country_name": "Singapore",
       "region": "",
-      "sessions": 127
+      "sessions": 135
     },
     "SG|(not set)": {
       "country": "SG",
@@ -2011,7 +2011,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Georgia",
-      "sessions": 234
+      "sessions": 235
     },
     "US|Hawaii": {
       "country": "US",
@@ -2191,6 +2191,6 @@
   "seed_range_days": 365,
   "thresholded": false,
   "timezone": "America/Los_Angeles",
-  "total_sessions": 709,
+  "total_sessions": 718,
   "version": 1
 }
