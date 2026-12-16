@@ -297,6 +297,17 @@
       "region": "Wales",
       "sessions": 1
     },
+    "HK||Hong Kong": {
+      "city": "Hong Kong",
+      "country": "HK",
+      "country_name": "Hong Kong",
+      "location": {
+        "latitude": 22.306927,
+        "longitude": 114.183064
+      },
+      "region": "",
+      "sessions": 1
+    },
     "IN|Ropar Division|Chandigarh": {
       "city": "Chandigarh",
       "country": "IN",
@@ -360,7 +371,7 @@
         "longitude": 103.853875
       },
       "region": "",
-      "sessions": 113
+      "sessions": 119
     },
     "TW|Changhua County|Beidou Township": {
       "city": "Beidou Township",
@@ -1698,6 +1709,10 @@
       "name": "United Kingdom",
       "sessions": 2
     },
+    "HK": {
+      "name": "Hong Kong",
+      "sessions": 1
+    },
     "IN": {
       "name": "India",
       "sessions": 1
@@ -1712,7 +1727,7 @@
     },
     "SG": {
       "name": "Singapore",
-      "sessions": 198
+      "sessions": 204
     },
     "TW": {
       "name": "Taiwan",
@@ -1728,7 +1743,7 @@
     }
   },
   "first_start": "2025-10-01",
-  "last_end": "2026-12-14",
+  "last_end": "2026-12-15",
   "metric": "sessions",
   "regions": {
     "(not set)|(not set)": {
@@ -1923,6 +1938,12 @@
       "region": "Wales",
       "sessions": 1
     },
+    "HK|": {
+      "country": "HK",
+      "country_name": "Hong Kong",
+      "region": "",
+      "sessions": 1
+    },
     "IN|Ropar Division": {
       "country": "IN",
       "country_name": "India",
@@ -1945,7 +1966,7 @@
       "country": "SG",
       "country_name": "Singapore",
       "region": "",
-      "sessions": 136
+      "sessions": 142
     },
     "SG|(not set)": {
       "country": "SG",
@@ -2191,6 +2212,6 @@
   "seed_range_days": 365,
   "thresholded": false,
   "timezone": "America/Los_Angeles",
-  "total_sessions": 719,
+  "total_sessions": 726,
   "version": 1
 }
