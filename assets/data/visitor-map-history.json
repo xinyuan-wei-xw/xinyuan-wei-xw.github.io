@@ -202,7 +202,7 @@
         "longitude": 121.434559
       },
       "region": "Shanghai",
-      "sessions": 3
+      "sessions": 4
     },
     "CN|Sichuan|Chengdu": {
       "city": "Chengdu",
@@ -1695,7 +1695,7 @@
     },
     "CN": {
       "name": "China",
-      "sessions": 17
+      "sessions": 18
     },
     "CO": {
       "name": "Colombia",
@@ -1743,7 +1743,7 @@
     }
   },
   "first_start": "2025-10-01",
-  "last_end": "2026-12-15",
+  "last_end": "2026-12-16",
   "metric": "sessions",
   "regions": {
     "(not set)|(not set)": {
@@ -1876,7 +1876,7 @@
       "country": "CN",
       "country_name": "China",
       "region": "Shanghai",
-      "sessions": 3
+      "sessions": 4
     },
     "CN|Sichuan": {
       "country": "CN",
@@ -2212,6 +2212,6 @@
   "seed_range_days": 365,
   "thresholded": false,
   "timezone": "America/Los_Angeles",
-  "total_sessions": 726,
+  "total_sessions": 727,
   "version": 1
 }
