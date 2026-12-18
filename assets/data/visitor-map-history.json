@@ -337,6 +337,13 @@
       "region": "Punjab",
       "sessions": 1
     },
+    "PT|Lisbon|Lisbon": {
+      "city": "Lisbon",
+      "country": "PT",
+      "country_name": "Portugal",
+      "region": "Lisbon",
+      "sessions": 1
+    },
     "SG|(not set)|(not set)": {
       "city": "(not set)",
       "country": "SG",
@@ -371,7 +378,7 @@
         "longitude": 103.853875
       },
       "region": "",
-      "sessions": 119
+      "sessions": 121
     },
     "TW|Changhua County|Beidou Township": {
       "city": "Beidou Township",
@@ -1725,9 +1732,13 @@
       "name": "Pakistan",
       "sessions": 1
     },
+    "PT": {
+      "name": "Portugal",
+      "sessions": 1
+    },
     "SG": {
       "name": "Singapore",
-      "sessions": 204
+      "sessions": 206
     },
     "TW": {
       "name": "Taiwan",
@@ -1743,7 +1754,7 @@
     }
   },
   "first_start": "2025-10-01",
-  "last_end": "2026-12-16",
+  "last_end": "2026-12-17",
   "metric": "sessions",
   "regions": {
     "(not set)|(not set)": {
@@ -1962,11 +1973,17 @@
       "region": "Punjab",
       "sessions": 1
     },
+    "PT|Lisbon": {
+      "country": "PT",
+      "country_name": "Portugal",
+      "region": "Lisbon",
+      "sessions": 1
+    },
     "SG|": {
       "country": "SG",
       "country_name": "Singapore",
       "region": "",
-      "sessions": 142
+      "sessions": 144
     },
     "SG|(not set)": {
       "country": "SG",
@@ -2212,6 +2229,6 @@
   "seed_range_days": 365,
   "thresholded": false,
   "timezone": "America/Los_Angeles",
-  "total_sessions": 727,
+  "total_sessions": 730,
   "version": 1
 }
