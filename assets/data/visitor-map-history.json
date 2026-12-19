@@ -1399,6 +1399,17 @@
       "region": "Texas",
       "sessions": 1
     },
+    "US|Texas|Edinburg": {
+      "city": "Edinburg",
+      "country": "US",
+      "country_name": "United States",
+      "location": {
+        "latitude": 26.303187,
+        "longitude": -98.159962
+      },
+      "region": "Texas",
+      "sessions": 1
+    },
     "US|Texas|Fort Worth": {
       "city": "Fort Worth",
       "country": "US",
@@ -1521,7 +1532,7 @@
         "longitude": -77.4827
       },
       "region": "Virginia",
-      "sessions": 8
+      "sessions": 9
     },
     "US|Virginia|Chantilly": {
       "city": "Chantilly",
@@ -1746,7 +1757,7 @@
     },
     "US": {
       "name": "United States",
-      "sessions": 474
+      "sessions": 476
     },
     "VN": {
       "name": "Vietnam",
@@ -1754,7 +1765,7 @@
     }
   },
   "first_start": "2025-10-01",
-  "last_end": "2026-12-17",
+  "last_end": "2026-12-18",
   "metric": "sessions",
   "regions": {
     "(not set)|(not set)": {
@@ -2175,7 +2186,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Texas",
-      "sessions": 13
+      "sessions": 14
     },
     "US|Utah": {
       "country": "US",
@@ -2193,7 +2204,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Virginia",
-      "sessions": 25
+      "sessions": 26
     },
     "US|Washington": {
       "country": "US",
@@ -2229,6 +2240,6 @@
   "seed_range_days": 365,
   "thresholded": false,
   "timezone": "America/Los_Angeles",
-  "total_sessions": 730,
+  "total_sessions": 732,
   "version": 1
 }
