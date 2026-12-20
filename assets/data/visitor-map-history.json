@@ -378,7 +378,7 @@
         "longitude": 103.853875
       },
       "region": "",
-      "sessions": 121
+      "sessions": 122
     },
     "TW|Changhua County|Beidou Township": {
       "city": "Beidou Township",
@@ -754,7 +754,7 @@
         "longitude": -84.401895
       },
       "region": "Georgia",
-      "sessions": 152
+      "sessions": 153
     },
     "US|Georgia|Dacula": {
       "city": "Dacula",
@@ -891,6 +891,13 @@
     },
     "US|Georgia|Tucker": {
       "city": "Tucker",
+      "country": "US",
+      "country_name": "United States",
+      "region": "Georgia",
+      "sessions": 1
+    },
+    "US|Georgia|Vinings": {
+      "city": "Vinings",
       "country": "US",
       "country_name": "United States",
       "region": "Georgia",
@@ -1390,7 +1397,7 @@
         "longitude": -96.841963
       },
       "region": "Texas",
-      "sessions": 1
+      "sessions": 2
     },
     "US|Texas|Eastland": {
       "city": "Eastland",
@@ -1408,7 +1415,7 @@
         "longitude": -98.159962
       },
       "region": "Texas",
-      "sessions": 1
+      "sessions": 2
     },
     "US|Texas|Fort Worth": {
       "city": "Fort Worth",
@@ -1749,7 +1756,7 @@
     },
     "SG": {
       "name": "Singapore",
-      "sessions": 206
+      "sessions": 207
     },
     "TW": {
       "name": "Taiwan",
@@ -1757,7 +1764,7 @@
     },
     "US": {
       "name": "United States",
-      "sessions": 476
+      "sessions": 480
     },
     "VN": {
       "name": "Vietnam",
@@ -1765,7 +1772,7 @@
     }
   },
   "first_start": "2025-10-01",
-  "last_end": "2026-12-18",
+  "last_end": "2026-12-19",
   "metric": "sessions",
   "regions": {
     "(not set)|(not set)": {
@@ -1994,7 +2001,7 @@
       "country": "SG",
       "country_name": "Singapore",
       "region": "",
-      "sessions": 144
+      "sessions": 145
     },
     "SG|(not set)": {
       "country": "SG",
@@ -2060,7 +2067,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Georgia",
-      "sessions": 235
+      "sessions": 237
     },
     "US|Hawaii": {
       "country": "US",
@@ -2186,7 +2193,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Texas",
-      "sessions": 14
+      "sessions": 16
     },
     "US|Utah": {
       "country": "US",
@@ -2240,6 +2247,6 @@
   "seed_range_days": 365,
   "thresholded": false,
   "timezone": "America/Los_Angeles",
-  "total_sessions": 732,
+  "total_sessions": 737,
   "version": 1
 }
