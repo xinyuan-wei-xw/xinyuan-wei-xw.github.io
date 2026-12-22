@@ -1,15 +1,15 @@
 {
  "wsj": {
-  "date": "20261221",
-  "count": 13,
-  "file": "wsj-20261221.html",
+  "date": "20261222",
+  "count": 14,
+  "file": "wsj-20261222.html",
   "site": "https://www.wsj.com",
   "name": "The Wall Street Journal"
  },
  "economist": {
-  "date": "20261221",
-  "count": 5,
-  "file": "economist-20261221.html",
+  "date": "20261222",
+  "count": 6,
+  "file": "economist-20261222.html",
   "site": "https://www.economist.com",
   "name": "The Economist"
  }
