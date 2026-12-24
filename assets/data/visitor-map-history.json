@@ -283,6 +283,13 @@
       "region": "Hessen",
       "sessions": 1
     },
+    "FR|Ile-de-France|Aubervilliers": {
+      "city": "Aubervilliers",
+      "country": "FR",
+      "country_name": "France",
+      "region": "Ile-de-France",
+      "sessions": 1
+    },
     "GB|England|London": {
       "city": "London",
       "country": "GB",
@@ -1131,7 +1138,7 @@
         "longitude": -73.981963
       },
       "region": "New York",
-      "sessions": 3
+      "sessions": 4
     },
     "US|New York|Oswego": {
       "city": "Oswego",
@@ -1730,6 +1737,10 @@
       "name": "Germany",
       "sessions": 3
     },
+    "FR": {
+      "name": "France",
+      "sessions": 1
+    },
     "GB": {
       "name": "United Kingdom",
       "sessions": 2
@@ -1764,7 +1775,7 @@
     },
     "US": {
       "name": "United States",
-      "sessions": 482
+      "sessions": 483
     },
     "VN": {
       "name": "Vietnam",
@@ -1772,7 +1783,7 @@
     }
   },
   "first_start": "2025-10-01",
-  "last_end": "2026-12-22",
+  "last_end": "2026-12-23",
   "metric": "sessions",
   "regions": {
     "(not set)|(not set)": {
@@ -1953,6 +1964,12 @@
       "country": "DE",
       "country_name": "Germany",
       "region": "Hessen",
+      "sessions": 1
+    },
+    "FR|Ile-de-France": {
+      "country": "FR",
+      "country_name": "France",
+      "region": "Ile-de-France",
       "sessions": 1
     },
     "GB|England": {
@@ -2145,7 +2162,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "New York",
-      "sessions": 8
+      "sessions": 9
     },
     "US|North Carolina": {
       "country": "US",
@@ -2247,6 +2264,6 @@
   "seed_range_days": 365,
   "thresholded": false,
   "timezone": "America/Los_Angeles",
-  "total_sessions": 739,
+  "total_sessions": 741,
   "version": 1
 }
