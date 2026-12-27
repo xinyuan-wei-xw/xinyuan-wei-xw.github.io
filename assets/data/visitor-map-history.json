@@ -385,7 +385,7 @@
         "longitude": 103.853875
       },
       "region": "",
-      "sessions": 123
+      "sessions": 124
     },
     "TW|Changhua County|Beidou Township": {
       "city": "Beidou Township",
@@ -801,7 +801,7 @@
         "longitude": -84.42498
       },
       "region": "Georgia",
-      "sessions": 2
+      "sessions": 3
     },
     "US|Georgia|Forest Park": {
       "city": "Forest Park",
@@ -1767,7 +1767,7 @@
     },
     "SG": {
       "name": "Singapore",
-      "sessions": 208
+      "sessions": 209
     },
     "TW": {
       "name": "Taiwan",
@@ -1775,7 +1775,7 @@
     },
     "US": {
       "name": "United States",
-      "sessions": 484
+      "sessions": 485
     },
     "VN": {
       "name": "Vietnam",
@@ -1783,7 +1783,7 @@
     }
   },
   "first_start": "2025-10-01",
-  "last_end": "2026-12-25",
+  "last_end": "2026-12-26",
   "metric": "sessions",
   "regions": {
     "(not set)|(not set)": {
@@ -2018,7 +2018,7 @@
       "country": "SG",
       "country_name": "Singapore",
       "region": "",
-      "sessions": 146
+      "sessions": 147
     },
     "SG|(not set)": {
       "country": "SG",
@@ -2084,7 +2084,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Georgia",
-      "sessions": 238
+      "sessions": 239
     },
     "US|Hawaii": {
       "country": "US",
@@ -2264,6 +2264,6 @@
   "seed_range_days": 365,
   "thresholded": false,
   "timezone": "America/Los_Angeles",
-  "total_sessions": 743,
+  "total_sessions": 745,
   "version": 1
 }
