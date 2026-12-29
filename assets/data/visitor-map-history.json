@@ -473,6 +473,13 @@
       "region": "California",
       "sessions": 1
     },
+    "US|California|Cotati": {
+      "city": "Cotati",
+      "country": "US",
+      "country_name": "United States",
+      "region": "California",
+      "sessions": 1
+    },
     "US|California|Daly City": {
       "city": "Daly City",
       "country": "US",
@@ -545,6 +552,13 @@
       },
       "region": "California",
       "sessions": 6
+    },
+    "US|California|San Leandro": {
+      "city": "San Leandro",
+      "country": "US",
+      "country_name": "United States",
+      "region": "California",
+      "sessions": 1
     },
     "US|California|Santa Clara": {
       "city": "Santa Clara",
@@ -682,6 +696,17 @@
       },
       "region": "Florida",
       "sessions": 2
+    },
+    "US|Florida|Naples": {
+      "city": "Naples",
+      "country": "US",
+      "country_name": "United States",
+      "location": {
+        "latitude": 26.142059,
+        "longitude": -81.794992
+      },
+      "region": "Florida",
+      "sessions": 1
     },
     "US|Florida|Ocoee": {
       "city": "Ocoee",
@@ -957,6 +982,17 @@
       "region": "Illinois",
       "sessions": 1
     },
+    "US|Illinois|Urbana": {
+      "city": "Urbana",
+      "country": "US",
+      "country_name": "United States",
+      "location": {
+        "latitude": 40.109992,
+        "longitude": -88.204188
+      },
+      "region": "Illinois",
+      "sessions": 1
+    },
     "US|Indiana|Columbus": {
       "city": "Columbus",
       "country": "US",
@@ -1192,7 +1228,7 @@
         "longitude": -82.991956
       },
       "region": "Ohio",
-      "sessions": 3
+      "sessions": 4
     },
     "US|Ohio|McConnelsville": {
       "city": "McConnelsville",
@@ -1775,7 +1811,7 @@
     },
     "US": {
       "name": "United States",
-      "sessions": 485
+      "sessions": 490
     },
     "VN": {
       "name": "Vietnam",
@@ -1783,7 +1819,7 @@
     }
   },
   "first_start": "2025-10-01",
-  "last_end": "2026-12-27",
+  "last_end": "2026-12-28",
   "metric": "sessions",
   "regions": {
     "(not set)|(not set)": {
@@ -2060,7 +2096,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "California",
-      "sessions": 40
+      "sessions": 42
     },
     "US|Colorado": {
       "country": "US",
@@ -2078,7 +2114,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Florida",
-      "sessions": 22
+      "sessions": 23
     },
     "US|Georgia": {
       "country": "US",
@@ -2096,7 +2132,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Illinois",
-      "sessions": 15
+      "sessions": 16
     },
     "US|Indiana": {
       "country": "US",
@@ -2174,7 +2210,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Ohio",
-      "sessions": 6
+      "sessions": 7
     },
     "US|Oklahoma": {
       "country": "US",
@@ -2264,6 +2300,6 @@
   "seed_range_days": 365,
   "thresholded": false,
   "timezone": "America/Los_Angeles",
-  "total_sessions": 745,
+  "total_sessions": 750,
   "version": 1
 }
