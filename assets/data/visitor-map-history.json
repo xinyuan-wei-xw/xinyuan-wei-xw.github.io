@@ -385,7 +385,7 @@
         "longitude": 103.853875
       },
       "region": "",
-      "sessions": 124
+      "sessions": 125
     },
     "TW|Changhua County|Beidou Township": {
       "city": "Beidou Township",
@@ -1803,7 +1803,7 @@
     },
     "SG": {
       "name": "Singapore",
-      "sessions": 209
+      "sessions": 210
     },
     "TW": {
       "name": "Taiwan",
@@ -1819,7 +1819,7 @@
     }
   },
   "first_start": "2025-10-01",
-  "last_end": "2026-12-28",
+  "last_end": "2026-12-29",
   "metric": "sessions",
   "regions": {
     "(not set)|(not set)": {
@@ -2054,7 +2054,7 @@
       "country": "SG",
       "country_name": "Singapore",
       "region": "",
-      "sessions": 147
+      "sessions": 148
     },
     "SG|(not set)": {
       "country": "SG",
@@ -2300,6 +2300,6 @@
   "seed_range_days": 365,
   "thresholded": false,
   "timezone": "America/Los_Angeles",
-  "total_sessions": 750,
+  "total_sessions": 751,
   "version": 1
 }
