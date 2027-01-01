@@ -1819,7 +1819,7 @@
     }
   },
   "first_start": "2025-10-01",
-  "last_end": "2026-12-30",
+  "last_end": "2026-12-31",
   "metric": "sessions",
   "regions": {
     "(not set)|(not set)": {
