@@ -315,6 +315,17 @@
       "region": "",
       "sessions": 1
     },
+    "IN|Haryana|Gurugram": {
+      "city": "Gurugram",
+      "country": "IN",
+      "country_name": "India",
+      "location": {
+        "latitude": 28.450006,
+        "longitude": 77.019991
+      },
+      "region": "Haryana",
+      "sessions": 1
+    },
     "IN|Ropar Division|Chandigarh": {
       "city": "Chandigarh",
       "country": "IN",
@@ -786,7 +797,7 @@
         "longitude": -84.401895
       },
       "region": "Georgia",
-      "sessions": 154
+      "sessions": 155
     },
     "US|Georgia|Dacula": {
       "city": "Dacula",
@@ -1787,7 +1798,7 @@
     },
     "IN": {
       "name": "India",
-      "sessions": 1
+      "sessions": 2
     },
     "MX": {
       "name": "Mexico",
@@ -1811,7 +1822,7 @@
     },
     "US": {
       "name": "United States",
-      "sessions": 490
+      "sessions": 491
     },
     "VN": {
       "name": "Vietnam",
@@ -1819,7 +1830,7 @@
     }
   },
   "first_start": "2025-10-01",
-  "last_end": "2026-12-31",
+  "last_end": "2027-01-01",
   "metric": "sessions",
   "regions": {
     "(not set)|(not set)": {
@@ -2026,6 +2037,12 @@
       "region": "",
       "sessions": 1
     },
+    "IN|Haryana": {
+      "country": "IN",
+      "country_name": "India",
+      "region": "Haryana",
+      "sessions": 1
+    },
     "IN|Ropar Division": {
       "country": "IN",
       "country_name": "India",
@@ -2120,7 +2137,7 @@
       "country": "US",
       "country_name": "United States",
       "region": "Georgia",
-      "sessions": 239
+      "sessions": 240
     },
     "US|Hawaii": {
       "country": "US",
@@ -2300,6 +2317,6 @@
   "seed_range_days": 365,
   "thresholded": false,
   "timezone": "America/Los_Angeles",
-  "total_sessions": 751,
+  "total_sessions": 753,
   "version": 1
 }
